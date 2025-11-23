@@ -1,0 +1,9 @@
+version: "3.8"
+services:
+  drogon:
+    build: .
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./public:/opt/app/public:ro
+    restart: unless-stopped
